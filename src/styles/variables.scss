@@ -1,0 +1,80 @@
+// Design Tokens & Enterprise Variables
+
+:root {
+  // Brand Colors
+  --primary-color: #6367FF;
+  --primary-hover: #4F52E6;
+  --primary-light: #8494FF;
+  --primary-muted: #C9BEFF;
+  --accent-pink: #FFDBFD;
+  
+  // Neutral Colors (Premium White Theme)
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #F8F9FA;
+  --bg-tertiary: #F1F3F5;
+  --text-primary: #121217;
+  --text-secondary: #5C6479;
+  --text-muted: #8E96A9;
+  --border-color: #E9EBF0;
+  --border-hover: #D1D5DB;
+  
+  // Status Colors
+  --status-success: #10B981;
+  --status-success-light: #D1FAE5;
+  --status-warning: #F59E0B;
+  --status-warning-light: #FEF3C7;
+  --status-error: #EF4444;
+  --status-error-light: #FEE2E2;
+  
+  // Typography
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  // Font Sizes
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 1.875rem;
+  --fs-3xl: 2.25rem;
+
+  // Font Weights
+  --fw-light: 300;
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  // Spacing System
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.25rem;
+  --sp-6: 1.5rem;
+  --sp-8: 2rem;
+  --sp-10: 2.5rem;
+  --sp-12: 3rem;
+
+  // Border Radius System
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  // Elevation (Shadows)
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 10px 15px -3px rgba(99, 103, 255, 0.08), 0 4px 6px -4px rgba(99, 103, 255, 0.08);
+  --shadow-xl: 0 20px 25px -5px rgba(99, 103, 255, 0.1), 0 8px 10px -6px rgba(99, 103, 255, 0.1);
+  --shadow-glow: 0 0 20px rgba(99, 103, 255, 0.25);
+
+  // Transitions
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
