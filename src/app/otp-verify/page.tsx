@@ -1,12 +1,12 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, Suspense } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { ShieldCheck } from 'lucide-react';
 import OTPInput from '@/components/ui/OTPInput/OTPInput';
 import Button from '@/components/ui/Button/Button';
 
-export default function OTPVerifyPage() {
+function OTPVerifyContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const email = searchParams.get('email') || 'your account';
@@ -65,6 +65,22 @@ export default function OTPVerifyPage() {
         </div>
       </div>
     </div>
+  );
+}
+
+export default function OTPVerifyPage() {
+  return (
+    <Suspense fallback={
+      <div style={containerStyle}>
+        <div style={cardStyle}>
+          <div style={headerStyle}>
+            <h2 style={titleStyle}>Loading...</h2>
+          </div>
+        </div>
+      </div>
+    }>
+      <OTPVerifyContent />
+    </Suspense>
   );
 }
 

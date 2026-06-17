@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, Suspense } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { Grid, List, Search, Heart, SlidersHorizontal, ChevronRight, Eye, ShoppingCart, Sliders } from 'lucide-react';
 import Header from '@/components/shared/Header';
@@ -10,7 +10,7 @@ import Input from '@/components/ui/Input/Input';
 import Modal from '@/components/ui/Modal/Modal';
 import { useAppStore, MockProduct } from '@/store/appStore';
 
-export default function ProductsPage() {
+function ProductsContent() {
   const searchParams = useSearchParams();
   const products = useAppStore((state) => state.products);
   const setProducts = useAppStore((state) => state.setProducts);
@@ -340,6 +340,24 @@ export default function ProductsPage() {
 
       <Footer />
     </div>
+  );
+}
+
+export default function ProductsPage() {
+  return (
+    <Suspense fallback={
+      <div style={containerStyle}>
+        <Header />
+        <main style={mainContent}>
+          <div style={{ textAlign: 'center', padding: 'var(--sp-12) 0' }}>
+            <h3>Loading Products Catalog...</h3>
+          </div>
+        </main>
+        <Footer />
+      </div>
+    }>
+      <ProductsContent />
+    </Suspense>
   );
 }
 
